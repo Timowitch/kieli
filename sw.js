@@ -1,4 +1,4 @@
-const CACHE_NAME = "kieli-shell-v3";
+const CACHE_NAME = "kieli-shell-v4";
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
